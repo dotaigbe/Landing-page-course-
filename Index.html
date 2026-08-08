@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build High-Converting Pages on Your Phone | Free Training</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+    :root {
+        --bg-primary: #0E1017;
+        --bg-secondary: #161922;
+        --text-main: #FFFFFF;
+        --text-muted: #A1A1AA;
+        --accent-cta: #FF6B35;
+        --accent-green: #00E58E;
+        --border-color: #272A35;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+        background-color: var(--bg-primary);
+        color: var(--text-main);
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        background-image: radial-gradient(circle at top, #161922 0%, #0E1017 40%);
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+
+    section { padding: 64px 0; border-bottom: 1px solid var(--border-color); }
+    section:last-child { border-bottom: none; padding-bottom: 96px; }
+
+    /* Typography */
+    .eyebrow {
+        color: var(--text-muted);
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 600;
+        margin-bottom: 16px;
+        display: block;
+    }
+    
+    .label {
+        display: inline-block;
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin-bottom: 16px;
+    }
+
+    h1 { font-size: 32px; font-weight: 800; line-height: 1.2; margin-bottom: 24px; }
+    h2 { font-size: 24px; font-weight: 600; line-height: 1.3; margin-bottom: 24px; }
+    p { margin-bottom: 16px; font-size: 16px; color: var(--text-muted); }
+    strong { color: var(--text-main); font-weight: 600; }
+    
+    /* Buttons */
+    .cta-btn {
+        display: block;
+        width: 100%;
+        background-color: var(--accent-cta);
+        color: #ffffff;
+        text-align: center;
+        padding: 18px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 16px;
+        margin: 32px 0 12px 0;
+        box-shadow: 0 4px 14px rgba(255, 107, 53, 0.25);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .cta-btn:active { transform: scale(0.98); }
+    .cta-subtext { text-align: center; font-size: 13px; color: var(--text-muted); }
+
+    /* Lists & Cards */
+    ul { list-style: none; margin-bottom: 24px; }
+    ul li { 
+        position: relative; 
+        padding-left: 28px; 
+        margin-bottom: 12px; 
+        color: var(--text-muted);
+    }
+    ul.check-list li::before {
+        content: "✅";
+        position: absolute;
+        left: 0;
+        top: 2px;
+        font-size: 14px;
+    }
+
+    .card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 24px;
+        margin-bottom: 16px;
+    }
+    .card-number { color: var(--text-main); font-weight: 800; margin-bottom: 8px; font-size: 14px;}
+    
+    .inner-circle-card {
+        border-top: 2px solid var(--accent-green);
+        text-align: center;
+    }
+
+    /* Flows */
+    .flow-diagram {
+        background: var(--bg-secondary);
+        padding: 24px;
+        border-radius: 8px;
+        margin: 24px 0;
+        font-family: monospace;
+        font-size: 14px;
+        text-align: center;
+    }
+    .flow-bad { color: #FF4E4E; margin-bottom: 16px;}
+    .flow-good { color: var(--accent-green); }
+
+    /* Portrait */
+    .portrait {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: var(--bg-secondary); /* Replace with image */
+        margin-bottom: 20px;
+        border: 2px solid var(--border-color);
+    }
+
+    /* Desktop Adjustments */
+    @media (min-width: 768px) {
+        h1 { font-size: 42px; }
+        h2 { font-size: 32px; }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        .card { margin-bottom: 0; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- SECTION 1 -->
+    <section>
+        <span class="eyebrow">Free Training</span>
+        <h1>Stop Losing Money on Ads: Every Time You Send Ad Traffic to Your DMs, You’re Losing Sales.</h1>
+        <p>This free training shows you how to build a working landing page on your phone in 20 minutes — using AI to structure it right, write high-converting copy (even if your English is weak), and design a clean layout that looks professional.</p>
+        <p>No laptop. No designer. No guesswork. Just a simple system that captures every lead and turns them into buyers — while you sleep.</p>
+        
+        <a href="#" class="cta-btn">👉 JOIN FREE TRAINING</a>
+        <p class="cta-subtext">Only for people ready to stop losing sales.</p>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section>
+        <span class="label">THE LEAK</span>
+        <h2>Why Your Ads Aren’t Making Money</h2>
+        <p>You spend <strong>₦5,000 → ₦20,000</strong> on ads.<br>People click.<br>You send them to your DMs.<br>Some ask questions.<br>Most disappear.<br><strong>Then the money disappears with them.</strong></p>
+        
+        <p>You have:</p>
+        <ul>
+            <li>No proper landing page</li>
+            <li>No lead capture</li>
+            <li>No follow-up system</li>
+            <li>No structured sales message</li>
+        </ul>
+
+        <p>The problem isn't always your ad.<br><strong>Sometimes, it's what happens AFTER the click.</strong></p>
+
+        <div class="flow-diagram">
+            <div class="flow-bad">🚫 AD → CLICK → DM → GHOST</div>
+            <div class="flow-good">✅ AD → LANDING PAGE → LEAD → SALE</div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 & 4 (Combined structurally for brevity, adapt as needed) -->
+    <section>
+        <span class="label">THE FIX</span>
+        <h2>One Page. A Better Way to Capture Sales.</h2>
+        <p>In this free training, you'll learn how to use free AI tools on your phone to:</p>
+        <ul class="check-list">
+            <li>Build a working landing page in 20 minutes</li>
+            <li>Let AI help write the copy</li>
+            <li>Structure the page properly</li>
+            <li>Create a clean, professional design</li>
+            <li>Send leads directly to WhatsApp</li>
+            <li>Build without a laptop or coding</li>
+        </ul>
+        <p><em>The goal isn't to build a pretty website. The goal is to build a page that does a job.</em></p>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section>
+        <div class="portrait"></div>
+        <p>Hi, I’m Dominic.</p>
+        <p>I was a computer science student not because I loved coding, but because I wanted to build things that work.</p>
+        <p>But over time, I realized something:<br>Most people are obsessed with making websites that look good… But not one person was teaching how to make them bring sales.</p>
+        <p>I started using AI to write code, test designs, fix errors just to see what would happen. And one day, it hit me: What if we stopped pretending everyone needs a laptop or skills? What if I could teach anyone how to build a working landing page using only their phone?</p>
+        <p>So I went quiet. I went into the wilderness. Tested every tool. Every method. Every shortcut. Some worked. Most failed.</p>
+        <p>But after months of Searching , I found it a simple, repeatable way to build high-converting pages on a phone in 20 minutes… using free AI tools.</p>
+        <p>Now, I’m sharing it with you. Not everything I discovered. Just enough. Some methods are free. Others are paid. But with the right instruction? You’ll get to the promised land.</p>
+        <p>No stress.<br>No confusion.<br><strong>I got you.</strong></p>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section>
+        <h2>What You'll Walk Away With</h2>
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-number">01 — The Structure</div>
+                <p>Understand exactly what sections a landing page needs and why.</p>
+            </div>
+            <div class="card">
+                <div class="card-number">02 — AI Copy</div>
+                <p>Use AI to help write persuasive copy without needing perfect English.</p>
+            </div>
+            <div class="card">
+                <div class="card-number">03 — Mobile Building</div>
+                <p>Build the page directly from your phone.</p>
+            </div>
+            <div class="card">
+                <div class="card-number">04 — Lead Capture & WhatsApp</div>
+                <p>Move qualified leads into WhatsApp so conversations happen after the landing page explains everything.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9 & 10 & 11 -->
+    <section>
+        <div class="card inner-circle-card">
+            <h2>🔒 Complete the Training → Get Invited to the Inner Circle</h2>
+            <p>A small group of Lagos creators who build, share, test, and launch using AI — not guesswork.</p>
+            <p>No dreamers. No freeloaders. Just doers.</p>
+        </div>
+    </section>
+    
+    <section style="text-align: center; border-bottom: none;">
+        <h2>Your Ads Are Already Getting Attention.</h2>
+        <p>The question is what happens after the click.</p>
+        <a href="#" class="cta-btn">👉 JOIN THE FREE TRAINING</a>
+        <p class="cta-subtext">Build the page. Capture the lead. Start the conversation.</p>
+    </section>
+
+</div>
+</body>
+</html>
